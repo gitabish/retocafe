@@ -43,7 +43,7 @@ const Navbar = () => {
             transition={{ type: 'spring', damping: 20 }}
             className="bg-[#1a1a1a] text-[#fdfcf5] kinetic-text text-2xl px-4 py-2 neo-brutal-border cursor-pointer hover:rotate-2 transition-transform"
           >
-            REMEDY.
+            GROOVE.
           </motion.div>
         </a>
         
@@ -270,7 +270,7 @@ export default function Home() {
                 </div>
               </FloatingDecoration>
             </span>
-            <span className="block text-stroke py-4">REMEDY.</span>
+            <span className="block text-stroke py-4">GROOVE.</span>
           </motion.h1>
 
           <motion.div 
@@ -282,7 +282,7 @@ export default function Home() {
             <div className="uppercase tracking-widest bg-[#1a1a1a] text-[#fdfcf5] px-6 py-3 inline-block -rotate-1 font-bold text-center relative z-10 leading-snug">
               VINTAGE COFFEE • VINYL <br /> SOUL • WARM VIBE
             </div>
-            <p className="font-display font-black text-xl italic text-[#9e2a2b]">Good morning Boppers!</p>
+            <p className="font-display font-black text-xl italic text-[#9e2a2b]">Good morning, groovers!</p>
           </motion.div>
           
           <div className="mt-12 flex flex-col md:row items-center justify-center gap-6">
@@ -311,7 +311,7 @@ export default function Home() {
             <div className="bg-[#ff5c00] w-48 h-48 rounded-full blur-3xl opacity-20 absolute -z-10" />
             <div className="p-4 bg-white brutalist-border overflow-hidden">
                 <Image 
-                  src="/remedy.jpg" 
+                  src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?auto=format&fit=crop&q=80&w=600&h=450" 
                   alt="Latte" 
                   width={200} 
                   height={200} 
@@ -334,7 +334,7 @@ export default function Home() {
             <div className="bg-[#9e2a2b] w-48 h-48 rounded-full blur-3xl opacity-20 absolute -z-10" />
             <div className="p-4 bg-[#fdfcf5] brutalist-border-red overflow-hidden">
                 <Image 
-                  src="/coffeeicon.jpg" 
+                  src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&q=80&w=500&h=280" 
                   alt="Coffee" 
                   width={250} 
                   height={250} 
@@ -379,9 +379,7 @@ export default function Home() {
               {/* DOWNLOAD BUTTON */}
               <div className="flex justify-center md:justify-start">
                 <motion.a 
-                  href="https://drive.google.com/file/d/1TjzG2sSdc4grnP879JXDerWP4wTj7POi/view?usp=sharing"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href="#menu"
                   whileHover={{ scale: 1.05, rotate: -2 }}
                   whileTap={{ scale: 0.95 }}
                   className="mt-12 bg-[#1a1a1a] text-white px-10 py-5 neo-brutal-border kinetic-text text-xl flex items-center gap-3 scrapbook-rotate-1 shadow-warm cursor-pointer no-underline"
@@ -451,7 +449,7 @@ export default function Home() {
               <Waves className="w-12 h-12 mx-auto mb-6 text-[#f4a261]" />
               <p className="font-mono text-xl max-w-lg uppercase font-black italic">
                 Clean food. Dreamy vibes. <br />
-                Good morning Boppers!
+                Good morning, groovers!
               </p>
             </motion.div>
           </div>
@@ -494,7 +492,7 @@ export default function Home() {
             </div>
             <div className="relative mt-auto pt-8 group-hover:-translate-y-4 transition-transform duration-500 overflow-hidden rounded-3xl">
                <Image 
-                  src="/terracotta_artisan_latte.webp" 
+                  src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&q=80&w=678&h=900" 
                   alt="Terracotta    Latte" 
                   width={600} 
                   height={400} 
@@ -547,7 +545,7 @@ export default function Home() {
           >
             <div className="w-1/2 md:w-1/3 flex-shrink-0">
               <Image 
-                src="/warm_peach_tart_pastry.jpg" 
+                src="https://images.unsplash.com/photo-1464305795204-6f5bbfc7fb81?auto=format&fit=crop&q=80&w=650&h=975" 
                 alt="Pastry" 
                 width={300} 
                 height={300} 
@@ -588,8 +586,8 @@ export default function Home() {
                 className="bg-[#2b2d42] p-8 brutalist-border rotate-3 relative z-10 shadow-warm"
               >
                   <Image 
-                    src="/remedy_story_image.jpg" 
-                    alt="Remedy Story" 
+                    src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&q=80&w=800&h=800" 
+                    alt="Groove Grounds story" 
                     width={800} 
                     height={600} 
                     className="sepia contrast-110 brutalist-border w-full h-auto"
@@ -618,14 +616,14 @@ export default function Home() {
                  <span className="text-[#ff5c00]">ROAST.</span>
                </h2>
                <p className="font-mono text-zinc-400 mt-8 text-lg leading-relaxed font-bold">
-                 Remedy isn&apos;t just a cafe. It&apos;s a laboratory where science meets soul. We spent years tracking down the rarest beans to create a roast that feels like a warm hug for your brain.
+                 Groove Grounds isn&apos;t just a cafe. It&apos;s a laboratory where science meets soul. We spent years tracking down the rarest beans to create a roast that feels like a warm hug for your brain.
                  <br /><br />
                  Every brick in this shop was laid with a playlist in mind. Every cup is a chapter. Welcome to our story.
                </p>
                <motion.div className="mt-12 flex flex-col sm:flex-row gap-8 items-center md:items-start">
                   <div className="text-center md:text-left">
                     <div className="kinetic-text text-5xl text-[#ff5c00]">4.9/5</div>
-                    <div className="font-mono text-[10px] text-zinc-500 uppercase font-black tracking-widest mt-2">REAL REVIEWS</div>
+                    <div className="font-mono text-[10px] text-zinc-500 uppercase font-black tracking-widest mt-2">GUEST RATING</div>
                   </div>
                   <div className="text-center md:text-left">
                     <div className="kinetic-text text-5xl text-[#e07a5f]">8.5K+</div>
@@ -751,8 +749,8 @@ export default function Home() {
           className="relative rounded-3xl overflow-hidden brutalist-border shadow-warm"
         >
           <Image 
-            src="/customer_community.jpg" 
-            alt="Remedy Community" 
+            src="https://images.unsplash.com/photo-1525610553991-2bede1a236e2?auto=format&fit=crop&q=80&w=1600&h=1200" 
+            alt="Groove Grounds community" 
             width={1920} 
             height={600} 
             className="w-full h-[400px] md:h-[600px] object-cover contrast-110 sepia-[0.1]"
@@ -775,7 +773,7 @@ export default function Home() {
           className="container mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-16 md:gap-12"
         >
             <div className="flex flex-col items-center md:items-start text-center md:text-left">
-               <h3 id="footer-logo" className="kinetic-text text-6xl md:text-7xl italic text-[#ff5c00]">REMEDY.CO</h3>
+               <h3 id="footer-logo" className="kinetic-text text-6xl md:text-7xl italic text-[#ff5c00]">GROOVE GROUNDS</h3>
                <p className="font-mono mt-8 text-lg max-w-md uppercase tracking-tight font-black text-zinc-400">
                  SIP THE CORE. <br />
                  SPIN THE CLASSICS. <br />
@@ -864,9 +862,9 @@ export default function Home() {
         </motion.div>
         
         <div className="container mx-auto px-6 mt-20 pt-12 border-t-2 border-zinc-800 flex flex-col md:flex-row justify-between items-center gap-6 text-[10px] font-mono uppercase font-bold text-zinc-500 text-center">
-           <span>© 2024 REMEDY COFFEE COLLECTIVE</span>
+           <span>© 2024 GROOVE GROUNDS</span>
            <span>NO REASON. NO LIMITS. ONLY VIBES.</span>
-           <span>BUILT BY REMEDY_ART_DEPT</span>
+           <span>BUILT BY ABISH. CONCEPT DESIGN, NOT AFFILIATED WITH ANY REAL BUSINESS</span>
         </div>
       </footer>
 

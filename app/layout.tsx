@@ -20,16 +20,16 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
-  title: 'retocafe | Sip. Play. Vibe.',
+  title: 'Groove Grounds | Sip. Play. Vibe.',
   description: 'Neo-Brutalist Cafe & Gaming Hangout',
   icons: {
-    icon: '/coffeeicon.jpg',
-    apple: '/coffeeicon.jpg',
+    icon: 'https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&q=80&w=128&h=128',
+    apple: 'https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&q=80&w=128&h=128',
   },
   openGraph: {
-    title: 'retocafe | Sip. Play. Vibe.',
+    title: 'Groove Grounds | Sip. Play. Vibe.',
     description: 'Neo-Brutalist Cafe & Gaming Hangout',
-    images: ['/remedy.jpg'],
+    images: ['https://images.unsplash.com/photo-1559925393-8be0ec4767c8?auto=format&fit=crop&q=80&w=1200&h=630'],
   },
 };
 
